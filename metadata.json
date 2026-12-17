@@ -1,0 +1,6 @@
+{
+  "name": "GymQuots",
+  "description": "GymQuots — Modern Gym Management & Operations Dashboard powered by GoMet Digital Marketing Agency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
